@@ -1,3 +1,5 @@
+## v0.2.0 - 2026-11-30
+- Maintenance release: reviewed open issues, nothing actionable.
 - 2026-11-23: weekly housekeeping: link check and minor doc edits
 # Changelog
 
